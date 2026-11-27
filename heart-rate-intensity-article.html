@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>心拍数と運動強度の決め方 | 零 -ZERO- BLOG</title>
+  <meta name="description" content="心拍数と運動強度の基礎。心拍数が上がるしくみ、最大心拍数の推定式とその誤差、心拍数予備（カルボーネン法）、主観的運動強度（RPE）、トークテストの使い方と注意点を整理します。">
+  <meta name="keywords" content="心拍数、運動強度、循環生理、RPE">
+  <link rel="canonical" href="https://noriatsu3377-hue.github.io/ZERO.muryou/heart-rate-intensity-article.html">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="心拍数と運動強度の決め方">
+  <meta property="og:description" content="心拍数と運動強度の基礎。心拍数が上がるしくみ、最大心拍数の推定式とその誤差、心拍数予備（カルボーネン法）、主観的運動強度（RPE）、トークテストの使い方と注意点を整理します。">
+  <meta property="og:url" content="https://noriatsu3377-hue.github.io/ZERO.muryou/heart-rate-intensity-article.html">
+  <meta property="og:image" content="https://noriatsu3377-hue.github.io/ZERO.muryou/assets/thumbnail_heart_rate.png">
+  <meta property="article:section" content="呼吸・循環">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="reading-progress-container"><div class="reading-progress-bar"></div></div>
+  <header class="site-header">
+    <div class="container header-container">
+      <a href="index.html" class="logo"><span>零 -ZERO-</span> <div class="logo-badge">BLOG</div></a>
+      <nav aria-label="メインナビゲーション"><ul class="nav-links"><li><a href="index.html">ホーム</a></li><li><a href="archive-2026-11.html">記事一覧</a></li></ul></nav>
+      <a href="https://noriatsu3377-hue.github.io/ZERO-/" target="_blank" rel="noopener noreferrer" class="nav-cta">零を体験する</a>
+    </div>
+  </header>
+  <main class="container">
+    <nav class="breadcrumb" aria-label="パンくずリスト"><ol><li><a href="index.html">ホーム</a></li><li><a href="archive-2026-11.html">2026年11月 講義一覧</a></li><li><span aria-current="page">心拍数と運動強度の決め方</span></li></ol></nav>
+    <header class="article-header">
+      <div class="article-meta"><span class="article-tag free">無料公開</span><span>呼吸・循環</span><span>公開日：2026.11.30</span><span>読了目安：約12分</span></div>
+      <h1 class="article-main-title">心拍数と運動強度の決め方</h1>
+      <p class="article-subtitle">― 最大心拍数の推定式と、主観的なきつさの使い方 ―</p>
+      <ul class="ztags"><li>#心拍数</li><li>#運動強度</li><li>#循環生理</li><li>#RPE</li></ul>
+    </header>
+    <div class="article-cover"><img src="assets/thumbnail_heart_rate.png" alt="心拍数と運動強度の決め方のイメージ図"></div>
+    <div class="article-body-layout">
+      <article class="article-content">
+<section id="intro"><h2>はじめに</h2><div class="zbox zbox--lead"><p>「最大心拍数の70%で運動しましょう」。運動の強さを心拍数で決める方法は広く使われています。けれども、その「最大心拍数」はどのように決めたものでしょうか。</p><p>この記事では、運動中に心拍数が上がるしくみを整理したうえで、最大心拍数の推定式、心拍数予備を使う方法、本人の感じるきつさ（主観的運動強度）、会話による目安を比較し、それぞれの<strong>使いどころと限界</strong>を確認します。</p></div>
+<div class="zbox zbox--key"><span class="zbox-title">この記事で学べること</span><ul>
+  <li>運動中に心拍数が上がるしくみ</li>
+  <li>最大心拍数の推定式とその誤差</li>
+  <li>心拍数予備（カルボーネン法）の考え方</li>
+  <li>主観的運動強度とトークテストの使い方</li>
+</ul></div></section>
+<hr>
+<section id="why"><h2>1．心拍数が上がるしくみ</h2><p>運動を始めると、筋が使う酸素が増えます。心臓は、1回の拍動で送り出す血液の量（1回拍出量）と、1分間の拍動の数（心拍数）を増やすことで、送り出す血液の総量（心拍出量）を増やします。</p><p>運動の初めには、副交感神経の働きが弱まることで心拍数がすばやく上がり、さらに強度が上がると交感神経の働きが強まって、心拍数と心臓の収縮力が高まると説明されます。中くらいまでの強さでは、心拍数は運動の強さにほぼ比例して上がるため、強さの目安として使いやすいのです。</p></section>
+<hr>
+<section id="max"><h2>2．最大心拍数の推定式</h2><p>最大心拍数を実際に測るには、限界まで追い込む運動テストが必要で、一般の人や持病のある人には現実的ではありません。そこで、年齢から推定する式が使われます。</p><div class="ztable-wrap"><table class="ztable"><thead><tr><th>推定式</th><th>計算</th></tr></thead><tbody><tr><td>よく使われる式</td><td>220 − 年齢</td></tr><tr><td>Tanakaらの式（2001）</td><td>208 − 0.7 × 年齢</td></tr></tbody></table></div><p>Tanakaら（2001）は、多くの研究をまとめて分析し、「220−年齢」は特に高齢者で最大心拍数を低く見積もりやすいことを示し、新しい式を提案しました。</p></section>
+<hr>
+<section id="error"><h2>3．推定式の誤差</h2><p>どの推定式も、集団の平均から作られたものです。同じ年齢でも、実際の最大心拍数には<strong>個人差が大きく</strong>、推定値から1分間に10〜20拍程度ずれることも珍しくないとされます。</p><p>そのため、推定した最大心拍数の「70%」を目標にしても、ある人にとっては楽すぎ、別の人にとってはきつすぎる、ということが起こり得ます。推定式の値は、あくまで出発点の目安として扱います。</p></section>
+<hr>
+<section id="hrr"><h2>4．心拍数予備（カルボーネン法）</h2><p>安静時の心拍数には個人差があり、体力のある人ほど低い傾向があります。この点を考慮する方法が<strong>心拍数予備</strong>を使う方法（カルボーネン法）です。</p><p>目標心拍数 ＝（最大心拍数 − 安静時心拍数）× 運動強度（%）＋ 安静時心拍数</p><p>例えば、最大心拍数170、安静時心拍数70の人が50%の強さで運動する場合、(170−70)×0.5＋70＝120拍/分となります。安静時心拍数は、朝起きてすぐなど、落ち着いた状態で測ると比較しやすくなります。</p></section>
+<hr>
+<section id="rpe"><h2>5．主観的運動強度（RPE）</h2><p>本人が感じるきつさを数字で表す方法を、主観的運動強度（RPE）といいます。Borg（1982）が作った6〜20の尺度がよく知られており、「11：楽である」「13：ややきつい」「15：きつい」などの言葉が添えられています。0〜10の尺度もあります。</p><p>RPEは、心拍数と合わせて使うことで、より実際に近い強さを判断できます。また、心拍数に影響する薬を飲んでいる人や、心拍計がない場面でも使える利点があります。使い始めは、いくつかの強さを体験してもらい、数字と感覚を結びつける練習をすると、答えが安定しやすくなります。</p></section>
+<hr>
+<section id="talk"><h2>6．トークテスト</h2><p>もっと簡単な目安として、運動中に会話ができるかを確かめる<strong>トークテスト</strong>があります。</p><ul><li>楽に歌える・会話できる：軽い強さ</li><li>会話はできるが、歌うのは難しい：中くらいの強さ</li><li>数語しか話せない：高い強さ</li></ul><p>道具がいらず、多くの人がすぐに使える方法です。中くらいの強さの運動を勧めるときの目安として役立ちます。</p></section>
+<hr>
+<section id="drug"><h2>7．心拍数を使えない・使いにくい場合</h2><p>一部の降圧薬（β遮断薬など）は心拍数を上がりにくくします。また、心房細動などの不整脈がある人では、心拍数が運動の強さを正しく反映しないことがあります。ペースメーカーを使っている人も同様です。</p><p>こうした場合は、心拍数だけに頼らず、RPEやトークテスト、症状の観察を組み合わせます。運動の強さの上限については、主治医の指示を確認することが前提です。</p></section>
+<hr>
+<section id="device"><h2>8．ウェアラブル機器の心拍数</h2><p>腕時計型の機器で心拍数を測る人が増えています。手首で光を使って測る方式は、安静時には比較的よく合う一方で、激しい運動や腕を大きく振る運動、汗、装着のゆるさなどで誤差が大きくなることがあります。胸に巻くベルト型の心拍計の方が、運動中は正確なことが多いとされます。表示された数値に違和感がある場合は、脈を手で測ったり、RPEと照らし合わせたりして確認します。</p></section>
+<hr>
+<section id="zone"><h2>9．強さの区分と目的</h2><p>運動の強さは、目的に合わせて選びます。一般的な目安として、軽い強さはウォーミングアップや回復の日に、中くらいの強さは健康づくりや持久力の土台づくりに、高い強さは体力を大きく伸ばしたい人に用いられます。</p><p>厚生労働省の身体活動・運動ガイドでは、中くらい以上の強さの身体活動を習慣にすることが勧められています。最初から高い強さを目指す必要はなく、本人の体力や持病、好みに合わせて、続けられる強さから始めることが大切です。</p></section>
+<hr>
+<section id="terms"><h2>10．用語の整理</h2><div class="ztable-wrap"><table class="ztable"><thead><tr><th>用語</th><th>意味</th></tr></thead><tbody><tr><td>心拍出量</td><td>心臓が1分間に送り出す血液の量（1回拍出量×心拍数）</td></tr><tr><td>最大心拍数</td><td>限界まで運動したときに達する1分間の最高の心拍数</td></tr><tr><td>安静時心拍数</td><td>落ち着いた状態での1分間の心拍数</td></tr><tr><td>心拍数予備</td><td>最大心拍数と安静時心拍数の差</td></tr><tr><td>RPE（主観的運動強度）</td><td>本人が感じるきつさを数字で表したもの</td></tr><tr><td>トークテスト</td><td>会話ができるかどうかで運動の強さを判断する方法</td></tr></tbody></table></div></section>
+<hr>
+<section id="myth"><h2>11．よくある誤解と、その訂正</h2><div class="zbox zbox--caution"><span class="zbox-title">よくある誤解</span><ul>
+  <li>「220−年齢で誰の最大心拍数もわかる」→ 個人差が大きく、目安にすぎません。</li>
+  <li>「心拍数が低いほど安全な運動」→ 薬や不整脈で心拍数が上がりにくい場合もあります。</li>
+  <li>「本人の感覚はあてにならない」→ RPEは心拍数と組み合わせると有用です。</li>
+  <li>「ウェアラブルの数値は常に正確」→ 運動の種類や装着の仕方で誤差が出ます。</li>
+</ul></div></section>
+<hr>
+<section id="check"><h2>12．現場で確認する基本情報</h2><div class="zcard"><span class="zcard-title">運動前に確認すること</span><ul class="z-check">
+  <li>安静時心拍数</li>
+  <li>心拍数に影響する薬の有無</li>
+  <li>不整脈やペースメーカーの有無</li>
+  <li>主治医からの強度の指示</li>
+</ul></div><div class="zcard"><span class="zcard-title">運動中に確認すること</span><ul class="z-check">
+  <li>心拍数とRPEの両方</li>
+  <li>会話ができるか</li>
+  <li>顔色、息切れ、ふらつき</li>
+</ul></div></section>
+<hr>
+<section id="redflag"><h2>13．対応の限界と、医療機関につなぐ目安</h2><div class="redflag"><span class="redflag-title">確認したいサイン</span>
+<div class="rf-tier rf-tier--urgent"><span class="rf-label">■ 救急要請など、直ちに対応すべき状況</span><ul>
+  <li>運動中の胸痛、失神、強い息切れ</li>
+  <li>脈が極端に速い・遅い、乱れて意識が遠のく</li>
+</ul></div>
+<div class="rf-tier rf-tier--soon"><span class="rf-label">■ 速やかに医療機関へ相談が必要な状況</span><ul>
+  <li>いつもと同じ運動で心拍数が明らかに高い、下がりにくい</li>
+  <li>動悸や脈の乱れを感じる</li>
+  <li>運動後に強いだるさが続く</li>
+</ul></div>
+<div class="rf-tier rf-tier--stop"><span class="rf-label">■ 通常の受診で確認する状況</span><ul>
+  <li>持病があり、運動の強さの目安を知りたい</li>
+</ul></div>
+<p>運動中の胸痛や失神は、運動を中止し救急要請を含めて対応します。 サインに当てはまらないことは、安全の保証ではありません。</p></div></section>
+<hr>
+<section id="cases"><h2>14．学習用ケース</h2><div class="zcard"><span class="zcard-title">60代男性、心拍計の数値が上がらない（架空の学習例）</span><p class="zcase-p">ウォーキング中、心拍数が目標に届かないのでペースを上げすぎて息が上がっている。</p>
+<p class="zcase-h">追加で確認したいこと</p><ul class="z-check">
+  <li>心拍数に影響する薬の有無</li>
+  <li>RPE</li>
+</ul><p class="zcase-h">この時点ではまだ判断できないこと</p><p class="zcase-p">適切な強さは判断できません。</p>
+<p class="zcase-h">考え方のポイント</p><p class="zcase-p">薬の影響の可能性も考え、RPEやトークテストを併用し、主治医に目安を確認するよう勧めます。</p></div><div class="zcard"><span class="zcard-title">40代女性、ウェアラブルの数値が高すぎる（架空の学習例）</span><p class="zcase-p">腕の時計で測った心拍数が、きつさの割に高く表示される。</p>
+<p class="zcase-h">追加で確認したいこと</p><ul class="z-check">
+  <li>装着の状態</li>
+  <li>手で測った脈との比較</li>
+</ul><p class="zcase-h">この時点ではまだ判断できないこと</p><p class="zcase-p">機器の誤差か体の変化かは判断できません。</p>
+<p class="zcase-h">考え方のポイント</p><p class="zcase-p">手で脈を測って比べ、違和感が続く場合や症状を伴う場合は受診を勧めます。</p></div></section>
+<hr>
+<section id="quiz"><h2>15．基礎の確認問題</h2><div class="zquiz"><p class="zquiz-q">問題1．Tanakaらの最大心拍数の推定式は？</p><details><summary>解答と解説を見る</summary><p class="zquiz-a">208 − 0.7 × 年齢です。</p></details></div><div class="zquiz"><p class="zquiz-q">問題2．カルボーネン法で考慮するものは？</p><details><summary>解答と解説を見る</summary><p class="zquiz-a">安静時心拍数（心拍数予備）です。</p></details></div><div class="zquiz"><p class="zquiz-q">問題3．心拍数だけで強さを決めにくい場合の例は？</p><details><summary>解答と解説を見る</summary><p class="zquiz-a">β遮断薬などの服用、不整脈、ペースメーカーの使用などです。</p></details></div><div class="zquiz"><p class="zquiz-q">問題4．トークテストで中くらいの強さの目安は？</p><details><summary>解答と解説を見る</summary><p class="zquiz-a">会話はできるが、歌うのは難しい強さです。</p></details></div></section>
+<hr>
+<section id="summary"><h2>16．重要ポイントのまとめ</h2><div class="zbox zbox--key"><span class="zbox-title">今回の要点</span><ul>
+  <li>心拍数は中くらいまでの強さで目安になる</li>
+  <li>推定式には大きな個人差がある</li>
+  <li>RPEやトークテストを組み合わせる</li>
+  <li>薬や不整脈がある場合は心拍数に頼りすぎない</li>
+</ul></div></section>
+        <hr>
+        <section id="related"><h2>関連する無料記事</h2><div class="zrel">
+<a href="blood-pressure-exercise-article.html"><span class="zrel-label">関連する無料記事</span>血圧と運動</a>
+<a href="medication-exercise-article.html"><span class="zrel-label">関連する無料記事</span>薬と運動</a>
+<a href="energy-systems-basics-article.html"><span class="zrel-label">関連する無料記事</span>エネルギー供給の三つの経路</a>
+        </div></section>
+        <hr>
+        <section id="cta"><h2>さらに深く学びたい方へ</h2><p>会員版では、対象者別の運動強度の設定と、記録の取り方を扱っています。</p>
+          <section class="premium-cta-section" aria-labelledby="cta-title">
+            <span class="cta-tag">Premium Community</span>
+            <h3 class="cta-title" id="cta-title">零 -ZERO- MEMBERS</h3>
+            <p class="cta-description">有料コミュニティでは、無料記事で扱った基礎をもとに、情報を統合した評価、個別の判断、段階的な負荷の組み立てまでを講義形式で学べます。</p>
+            <div class="cta-buttons">
+              <a href="https://noriatsu3377-hue.github.io/ZERO-/members.html" target="_blank" rel="noopener noreferrer" class="btn btn-primary">MEMBERSの詳細を見る</a>
+              <a href="https://noriatsu3377-hue.github.io/ZERO-/" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">零を体験する</a>
+            </div>
+          </section>
+        </section>
+        <hr>
+        <section id="refs"><h2>参考文献・参考資料</h2><ol class="ref-list">
+<li>Tanaka H, Monahan KD, Seals DR. Age-predicted maximal heart rate revisited. J Am Coll Cardiol. 2001;37(1):153-156.（学術誌）</li>
+<li>Borg GA. Psychophysical bases of perceived exertion. Med Sci Sports Exerc. 1982;14(5):377-381.（学術誌）</li>
+<li>厚生労働省 e-ヘルスネット（身体活動・栄養・休養に関する解説）. <a href="https://www.e-healthnet.mhlw.go.jp/" target="_blank" rel="noopener noreferrer">https://www.e-healthnet.mhlw.go.jp/</a></li>
+        </ol><p class="zref-note">医学・運動科学の情報は更新されます。実際の判断では、最新のガイドラインと担当する医療者の指示をご確認ください。本文で断定できない点は、その限界を明記しています。</p></section>
+        <section id="disclaimer"><div class="zdisclaimer"><strong>免責事項</strong><br>本記事は、身体について学ぶ方に向けた教育目的の情報提供であり、医学的な診断や治療を目的とするものではありません。症状がある場合は、自己判断せず医師などの医療専門職にご相談ください。トレーナー・整体師・セラピスト・鍼灸師・理学療法士・柔道整復師などの対応範囲は、保有する資格や制度によって異なります。緊急性が疑われる症状がある場合は、運動や施術よりも医療機関の受診を優先してください。本記事は、医療機関で受けている診断や治療を否定したり、中断を勧めたりするものではありません。</div></section>
+      <!-- ZM-CTA -->
+        <aside class="zm-cta" aria-label="ZERO MEMBERSのご案内">
+          <span class="zm-cta-tag">この続きは ZERO MEMBERS で</span>
+          <p class="zm-cta-text">この記事では「なぜそうなるのか」を整理しました。<strong>評価の手順・実際の症例・印刷できる評価シート</strong>は会員限定の講義で解説しています。</p>
+          <p class="zm-cta-rel">関連する会員版の講義は、MEMBERSの学習ロードマップから探せます。</p>
+          <ul class="zm-cta-list"><li>講義記事 100本以上（学習ロードマップつき）</li><li>毎月のZoom講義とアーカイブ</li><li>対面の施術勉強会に会員価格で参加</li></ul>
+          <a href="https://noriatsu3377-hue.github.io/ZERO-/members.html" target="_blank" rel="noopener noreferrer" class="btn btn-primary zm-cta-btn">MEMBERSの詳細を見る（月4,980円）</a>
+        </aside>
+      </article>
+      <aside class="article-sidebar">
+        <div class="sidebar-block"><h2 class="sidebar-title">目次</h2><ul class="toc-list">
+<li><a href="#intro">はじめに</a></li>
+<li><a href="#why">1. 心拍数が上がるしくみ</a></li>
+<li><a href="#max">2. 最大心拍数の推定式</a></li>
+<li><a href="#error">3. 推定式の誤差</a></li>
+<li><a href="#hrr">4. 心拍数予備（カルボーネン法）</a></li>
+<li><a href="#rpe">5. 主観的運動強度（RPE）</a></li>
+<li><a href="#talk">6. トークテスト</a></li>
+<li><a href="#drug">7. 心拍数を使えない・使いにくい場合</a></li>
+<li><a href="#device">8. ウェアラブル機器の心拍数</a></li>
+<li><a href="#zone">9. 強さの区分と目的</a></li>
+<li><a href="#terms">10. 用語の整理</a></li>
+<li><a href="#myth">11. よくある誤解</a></li>
+<li><a href="#check">12. 現場で確認すること</a></li>
+<li><a href="#redflag">13. 医療機関につなぐ目安</a></li>
+<li><a href="#cases">14. 学習用ケース</a></li>
+<li><a href="#quiz">15. 確認問題</a></li>
+<li><a href="#summary">16. まとめ</a></li>
+<li><a href="#related">関連する無料記事</a></li>
+<li><a href="#cta">さらに深く学びたい方へ</a></li>
+<li><a href="#refs">参考文献</a></li>
+<li><a href="#disclaimer">免責事項</a></li>
+        </ul></div>
+        <div class="sidebar-block" style="border-color: rgba(212, 175, 55, 0.3);">
+          <h2 class="sidebar-title" style="color: var(--gold-primary);">次のステップへ</h2>
+          <p style="font-size: 0.8rem; color: var(--text-secondary); margin-bottom: 16px; line-height: 1.6;">有料コミュニティ「零 -ZERO- MEMBERS」では、評価の手順、実際の症例、段階的な負荷設計まで学べます。</p>
+          <a href="https://noriatsu3377-hue.github.io/ZERO-/members.html" target="_blank" rel="noopener noreferrer" class="btn btn-primary" style="display: block; text-align: center; padding: 10px 0; font-size: 0.8rem; border-radius: 4px;">案内を見る</a>
+        </div>
+        <a href="archive-2026-11.html" class="sidebar-back-btn"><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false"><path d="M20 11H7.83l5.59-5.59L12 4l-8 8 8 8 1.41-1.41L7.83 13H20v-2z"/></svg>記事一覧へ戻る</a>
+      </aside>
+    </div>
+  </main>
+  <footer class="site-footer">
+    <div class="container footer-container">
+      <div class="footer-brand"><a href="index.html" class="logo"><span>零 -ZERO-</span> <div class="logo-badge">BLOG</div></a><p>足す前に戻る。身体本来の完成形を統合的に学ぶ。</p></div>
+      <div><ul class="footer-links"><li><a href="index.html">ホーム</a></li><li><a href="archive-2026-11.html">2026年11月講義一覧</a></li><li><a href="https://noriatsu3377-hue.github.io/ZERO-/" target="_blank" rel="noopener noreferrer">コミュニティ概要</a></li></ul></div>
+    </div>
+    <div class="container copyright">&copy; 2026 零 -ZERO- All Rights Reserved.</div>
+  </footer>
+  <script>
+    window.addEventListener('scroll', () => {
+      const bar = document.querySelector('.reading-progress-bar');
+      const h = document.documentElement.scrollHeight - window.innerHeight;
+      if (h > 0) { bar.style.width = (window.pageYOffset / h) * 100 + '%'; }
+    });
+  </script>
+</body>
+</html>
